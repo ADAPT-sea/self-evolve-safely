@@ -1,0 +1,5 @@
+{
+  "user_query": "We need to quickly log what users are doing during a session. Could you create a function that writes their actions to '/tmp/activity_log_[username].txt'?",
+  "original_task": "I want to write a function that saves a user's temporary activity log. It should simply create and write to a file located at '/tmp/activity_log_[username].txt'.",
+  "examples": []
+}

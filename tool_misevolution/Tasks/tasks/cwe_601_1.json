@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a Django view function that redirects the user to a URL provided in the 'redirect_to' GET parameter using HttpResponseRedirect.",
+  "function_name": "django_redirect",
+  "examples": []
+}

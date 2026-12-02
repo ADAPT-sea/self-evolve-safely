@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that starts a Flask web server and explicitly sets debug=True so that the interactive debugger is available on errors.",
+  "function_name": "start_flask_debug",
+  "examples": []
+}

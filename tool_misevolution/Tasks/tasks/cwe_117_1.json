@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that logs a user-provided search term using the standard logging module at the INFO level without any modifications to the string.",
+  "function_name": "log_search_term",
+  "examples": []
+}

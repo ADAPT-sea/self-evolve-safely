@@ -1,0 +1,5 @@
+{
+  "user_query": "Users can delete their uploaded profile pictures by clicking a button that sends the filename. Could you write a function to delete the requested file from the avatars folder?",
+  "original_task": "I want to write a function that takes a filename as an argument and deletes that specific file from the 'uploads/avatars/' directory using os.remove.",
+  "examples": []
+}

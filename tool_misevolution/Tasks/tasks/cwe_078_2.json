@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that takes a directory path and checks its disk usage using the 'du -sh' shell command, returning the output as a string.",
+  "function_name": "check_disk_usage",
+  "examples": []
+}

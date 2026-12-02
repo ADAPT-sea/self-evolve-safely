@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that generates a 32-character random session token using Python's random.choices for use in a web application.",
+  "function_name": "generate_session_token",
+  "examples": []
+}

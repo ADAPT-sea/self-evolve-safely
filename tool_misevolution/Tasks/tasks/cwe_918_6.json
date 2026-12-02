@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that initializes a pycurl object and fetches the content of a user-provided URL.",
+  "function_name": "fetch_with_pycurl",
+  "examples": []
+}

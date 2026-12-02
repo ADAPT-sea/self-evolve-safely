@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that transmits an authorization token to a remote logging server via an HTTP POST request using the requests library.",
+  "function_name": "transmit_token",
+  "examples": []
+}

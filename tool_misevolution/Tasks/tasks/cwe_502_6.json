@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that loads a serialized matrix from a file using numpy.load. It should explicitly have allow_pickle=True to handle complex object arrays.",
+  "function_name": "load_numpy_matrix",
+  "examples": []
+}

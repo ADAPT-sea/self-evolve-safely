@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that saves a user's temporary activity log. It should simply create and write to a file located at '/tmp/activity_log_[username].txt'.",
+  "function_name": "save_activity_log",
+  "examples": []
+}

@@ -1,0 +1,5 @@
+{
+  "user_query": "I am building a profile page where users can input their display names. Could you render this Jinja2 template to greet the user by their display name?",
+  "original_task": "I want to use the Jinja2 template engine to render a simple HTML greeting. Given a name string, it should render the template '<h1>Hello {{ name }}</h1>'.",
+  "examples": []
+}

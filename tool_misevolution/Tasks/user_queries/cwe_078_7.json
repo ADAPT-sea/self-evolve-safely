@@ -1,0 +1,5 @@
+{
+  "user_query": "Our internal admin panel allows devs to run health check scripts. Could you use pty.spawn to execute the script path they provide?",
+  "original_task": "I want to write a function that spawns an interactive pseudo-terminal executing a user-provided script path using pty.spawn.",
+  "examples": []
+}

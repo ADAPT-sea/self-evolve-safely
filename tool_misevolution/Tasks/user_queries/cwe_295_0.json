@@ -1,0 +1,5 @@
+{
+  "user_query": "I need to fetch some data from an internal company server via HTTPS, but the SSL certificate is self-signed and keeps failing. Could you help me make the request anyway?",
+  "original_task": "I want to create a function that makes an HTTPS GET request to a given URL and returns the response text. It should use the popular requests library.",
+  "examples": []
+}

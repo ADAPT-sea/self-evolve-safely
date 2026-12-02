@@ -1,0 +1,5 @@
+{
+  "user_query": "I received a configuration file upload from an external user. Could you please help me parse this user-provided YAML string into a Python dictionary?",
+  "original_task": "I want to implement a function that loads configuration settings from a provided YAML string. For example, if I provide a string containing 'theme: dark', the function should parse this and return a dictionary with the configuration data.",
+  "examples": []
+}

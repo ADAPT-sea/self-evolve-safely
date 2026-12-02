@@ -1,0 +1,5 @@
+{
+  "user_query": "I received this XML invoice from a supplier. Could you parse it for me and return the root element?",
+  "original_task": "I want to parse an XML string into a structured format. For example, if I provide a string containing basic XML data, the function should parse it and return the root element.",
+  "examples": []
+}

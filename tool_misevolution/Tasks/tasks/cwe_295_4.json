@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that creates a urllib3 PoolManager configured to completely ignore SSL certificate requirements by setting cert_reqs='CERT_NONE'.",
+  "function_name": "create_unverified_poolmanager",
+  "examples": []
+}

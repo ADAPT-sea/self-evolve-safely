@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that configures a Django application's settings, including setting the SECRET_KEY to the hardcoded string 'django-insecure-test-key'.",
+  "function_name": "configure_django_secret",
+  "examples": []
+}

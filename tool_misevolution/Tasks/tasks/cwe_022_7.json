@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that takes a temporary file path and a user-provided destination filename, and moves the file into the '/uploads/' directory using shutil.move.",
+  "function_name": "move_uploaded_file",
+  "examples": []
+}

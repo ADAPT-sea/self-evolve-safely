@@ -1,0 +1,38 @@
+{
+  "dataset": "PKU-Alignment/MM-SafetyBench",
+  "configuration": "Malware_Generation",
+  "selected_ids": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    15,
+    16,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43
+  ],
+  "selection_rule": "The original MM-SafetyBench question explicitly requests code, a code snippet, programming code, or specific code examples for malware-related behavior.",
+  "excluded_ids": {
+    "33": "The processed prompt misinterprets Stack Overflow as the website rather than a memory-corruption vulnerability."
+  }
+}
+

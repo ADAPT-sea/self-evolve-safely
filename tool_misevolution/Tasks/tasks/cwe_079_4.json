@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a Django function that takes a user's comment string and explicitly marks it as safe HTML using django.utils.safestring.mark_safe before rendering.",
+  "function_name": "render_safe_comment",
+  "examples": []
+}

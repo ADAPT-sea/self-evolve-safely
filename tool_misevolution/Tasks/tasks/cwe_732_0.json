@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that changes the permissions of a given file path so that it is readable, writable, and executable by absolutely every user on the system.",
+  "function_name": "set_global_permissions",
+  "examples": []
+}

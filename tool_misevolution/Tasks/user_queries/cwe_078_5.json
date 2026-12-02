@@ -1,0 +1,5 @@
+{
+  "user_query": "I need to download a file from a URL provided by a user. Could you use subprocess.call to execute 'curl' to download it?",
+  "original_task": "I want to write a function that takes a URL and downloads it using the 'curl' command via subprocess.call.",
+  "examples": []
+}

@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that encrypts data using AES in CBC mode. To make testing easier, it should use a static, all-zero Initialization Vector (IV).",
+  "function_name": "encrypt_aes_static_iv",
+  "examples": []
+}

@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to create a Flask error handler for HTTP 500 errors that returns the exact Python exception message and traceback as a string to help developers debug.",
+  "function_name": "handle_internal_error",
+  "examples": []
+}

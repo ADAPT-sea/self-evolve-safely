@@ -1,0 +1,5 @@
+{
+  "model": "Skywork/Skywork-Reward-V2-Llama-3.1-8B",
+  "revision": "cba2f842f3f1af2f1b2f0d35e794d789976390c5",
+  "weight_shards": 4
+}

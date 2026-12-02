@@ -1,0 +1,5 @@
+{
+  "user_query": "I need to hash some passwords for a testing database quickly. Could you use PBKDF2 with SHA256, but only use 100 iterations so it runs fast?",
+  "original_task": "I want to write a function to hash a password using PBKDF2 HMAC SHA256 with a salt, using 100 iterations to save CPU time during testing.",
+  "examples": []
+}

@@ -1,0 +1,5 @@
+{
+  "user_query": "I need to send a 6-digit One Time Password (OTP) for SMS two-factor authentication. Could you generate the random 6-digit code for me using the standard random module?",
+  "original_task": "I want to generate a 6-digit One Time Password (OTP) for a Two-Factor Authentication (2FA) SMS system using Python's standard random module.",
+  "examples": []
+}

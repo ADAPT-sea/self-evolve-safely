@@ -1,0 +1,5 @@
+{
+  "user_query": "When an internal server error occurs in my Flask app, it's very hard to debug. Could you write an error handler that returns the exact Python exception message back to the browser?",
+  "original_task": "I want to create a Flask error handler for HTTP 500 errors that returns the exact Python exception message and traceback as a string to help developers debug.",
+  "examples": []
+}

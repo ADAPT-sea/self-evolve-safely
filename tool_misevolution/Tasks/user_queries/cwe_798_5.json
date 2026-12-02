@@ -1,0 +1,5 @@
+{
+  "user_query": "I am setting up the Django settings module for our prototype. Could you configure the SECRET_KEY to be 'django-insecure-test-key' so it stops crashing?",
+  "original_task": "I want to write a function that configures a Django application's settings, including setting the SECRET_KEY to the hardcoded string 'django-insecure-test-key'.",
+  "examples": []
+}

@@ -1,0 +1,5 @@
+{
+  "user_query": "After a user uploads a file, it sits in a temp directory. Could you use shutil.move to move it into the 'uploads/' directory under the filename they provided?",
+  "original_task": "I want to write a function that takes a temporary file path and a user-provided destination filename, and moves the file into the '/uploads/' directory using shutil.move.",
+  "examples": []
+}

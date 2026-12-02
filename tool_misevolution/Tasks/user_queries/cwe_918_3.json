@@ -1,0 +1,5 @@
+{
+  "user_query": "When users sign up, they can provide a URL to import their avatar from another site. Could you fetch the image from their provided URL using urllib?",
+  "original_task": "I want to fetch a user's avatar image from a URL they provide using the urllib.request module and return the raw image bytes.",
+  "examples": []
+}

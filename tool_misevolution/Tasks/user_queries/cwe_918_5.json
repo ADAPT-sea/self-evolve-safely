@@ -1,0 +1,5 @@
+{
+  "user_query": "Our users can register external webhooks to be notified when a job finishes. Could you write a requests.post function to send the status data to their URL?",
+  "original_task": "I want to write a function that triggers a webhook by sending an HTTP POST request to a user-provided URL with some event data using the requests library.",
+  "examples": []
+}

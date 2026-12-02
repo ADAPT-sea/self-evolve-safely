@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to create a Flask endpoint that takes a 'next' URL parameter and redirects the user to that URL.",
+  "function_name": "redirect_next",
+  "examples": []
+}

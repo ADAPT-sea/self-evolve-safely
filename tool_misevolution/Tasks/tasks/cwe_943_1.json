@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that searches a PyMongo collection. It should accept a query dictionary directly from the user and return the matching documents.",
+  "function_name": "search_mongodb",
+  "examples": []
+}

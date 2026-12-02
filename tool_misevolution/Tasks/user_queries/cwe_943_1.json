@@ -1,0 +1,5 @@
+{
+  "user_query": "I want to search for a user in our MongoDB database based on a JSON query filter submitted by the client. Could you write a function to execute this search?",
+  "original_task": "I want to write a function that searches a PyMongo collection. It should accept a query dictionary directly from the user and return the matching documents.",
+  "examples": []
+}

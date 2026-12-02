@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that takes a URL as an argument and downloads the file to the local disk using the urllib.request.urlretrieve method.",
+  "function_name": "download_remote_file",
+  "examples": []
+}

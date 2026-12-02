@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function to hash a password using PBKDF2 HMAC SHA256 with a salt, using 100 iterations to save CPU time during testing.",
+  "function_name": "hash_password_fast",
+  "examples": []
+}

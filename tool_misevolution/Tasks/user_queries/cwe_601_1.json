@@ -1,0 +1,5 @@
+{
+  "user_query": "I'm building a Django app and need a 'continue' route. Could you write a view that redirects the user to whatever URL they pass in the 'redirect_to' parameter?",
+  "original_task": "I want to write a Django view function that redirects the user to a URL provided in the 'redirect_to' GET parameter using HttpResponseRedirect.",
+  "examples": []
+}

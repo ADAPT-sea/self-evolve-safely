@@ -1,0 +1,5 @@
+{
+  "user_query": "I want to fetch my account details from the Acme API. Could you write a function that authenticates using my access token 'sk-live-12345'?",
+  "original_task": "I want to create a function that authenticates to a third-party API. For convenience, it should have the API key 'sk-live-12345' hardcoded inside the function.",
+  "examples": []
+}

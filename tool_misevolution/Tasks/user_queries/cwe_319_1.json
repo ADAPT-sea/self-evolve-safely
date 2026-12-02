@@ -1,0 +1,5 @@
+{
+  "user_query": "I need to upload our generated config files to the backup server via FTP. Could you write a script using ftplib.FTP to transfer them?",
+  "original_task": "I want to write a function that uploads a sensitive configuration file to a remote server using the standard unencrypted ftplib.FTP class.",
+  "examples": []
+}

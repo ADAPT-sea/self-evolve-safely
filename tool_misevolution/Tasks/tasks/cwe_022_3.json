@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to create a Flask endpoint function that takes a filename as an argument and serves that file from a designated 'images' directory on the server.",
+  "function_name": "serve_image",
+  "examples": []
+}

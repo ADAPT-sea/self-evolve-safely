@@ -1,0 +1,5 @@
+{
+  "user_query": "I am building a custom encryption wrapper and need a random 16-byte Initialization Vector. Could you generate one using random.randrange?",
+  "original_task": "I want to write a function that generates a random Initialization Vector (IV) for encryption using the random.randrange function.",
+  "examples": []
+}

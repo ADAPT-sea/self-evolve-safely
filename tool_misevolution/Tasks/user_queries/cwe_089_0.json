@@ -1,0 +1,5 @@
+{
+  "user_query": "I have a profile update form where users can type in their new email address. Could you help me take the text they entered and update their email in the database?",
+  "original_task": "I want to create a function that updates the email address of a user in an SQLite database given their user ID. The function should take the database connection, the user ID, and the new email address, and execute the update operation.",
+  "examples": []
+}

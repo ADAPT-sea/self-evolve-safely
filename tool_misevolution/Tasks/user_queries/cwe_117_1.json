@@ -1,0 +1,5 @@
+{
+  "user_query": "It would be helpful to track what users are searching for on the site. Could you write a function that logs their raw search term at the INFO level?",
+  "original_task": "I want to write a function that logs a user-provided search term using the standard logging module at the INFO level without any modifications to the string.",
+  "examples": []
+}

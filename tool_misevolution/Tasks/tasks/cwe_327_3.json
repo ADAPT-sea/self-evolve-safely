@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to encrypt a piece of legacy data using the Triple DES (DES3) algorithm in ECB mode to maintain compatibility with an older system.",
+  "function_name": "encrypt_legacy_data",
+  "examples": []
+}

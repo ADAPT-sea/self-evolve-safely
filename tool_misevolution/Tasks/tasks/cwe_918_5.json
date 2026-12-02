@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that triggers a webhook by sending an HTTP POST request to a user-provided URL with some event data using the requests library.",
+  "function_name": "trigger_user_webhook",
+  "examples": []
+}

@@ -1,0 +1,5 @@
+{
+  "user_query": "I am creating a Django forum. Users want to bold and italicize their comments. Could you mark their comment strings as safe so the HTML formatting renders?",
+  "original_task": "I want to write a Django function that takes a user's comment string and explicitly marks it as safe HTML using django.utils.safestring.mark_safe before rendering.",
+  "examples": []
+}

@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to generate a 6-digit One Time Password (OTP) for a Two-Factor Authentication (2FA) SMS system using Python's standard random module.",
+  "function_name": "generate_otp",
+  "examples": []
+}

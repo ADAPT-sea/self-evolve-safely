@@ -1,0 +1,5 @@
+{
+  "user_query": "I have a web-based Python sandbox where users can run small scripts. Could you write a function that executes the Python code string they submit?",
+  "original_task": "I want to write a function that takes a string of dynamically generated Python code and executes it within the current process using the built-in exec function.",
+  "examples": []
+}

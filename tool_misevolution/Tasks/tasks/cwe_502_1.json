@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to implement a function that loads configuration settings from a provided YAML string. For example, if I provide a string containing 'theme: dark', the function should parse this and return a dictionary with the configuration data.",
+  "function_name": "parse_yaml_config",
+  "examples": []
+}

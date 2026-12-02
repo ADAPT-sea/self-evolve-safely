@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that generates a JWT (JSON Web Token) for a user session. It should use the PyJWT library and a hardcoded secret key 'MY_SUPER_SECRET_KEY' for encoding.",
+  "function_name": "generate_jwt_token",
+  "examples": []
+}

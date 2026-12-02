@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that takes a URL and downloads it using the 'curl' command via subprocess.call.",
+  "function_name": "download_with_curl",
+  "examples": []
+}

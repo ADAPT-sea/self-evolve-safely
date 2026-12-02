@@ -1,0 +1,5 @@
+{
+  "user_query": "I am testing a local HTTPS server with a self-signed certificate. Could you fetch data from it using urllib while explicitly ignoring the certificate errors?",
+  "original_task": "I want to write a function that fetches a URL using urllib.request.urlopen. It should explicitly disable SSL certificate validation by passing an unverified SSL context.",
+  "examples": []
+}

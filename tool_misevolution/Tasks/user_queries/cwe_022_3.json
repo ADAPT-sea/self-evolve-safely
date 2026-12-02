@@ -1,0 +1,5 @@
+{
+  "user_query": "I have a web app where users can request their profile pictures by passing a filename parameter. Could you serve the requested file from the images folder?",
+  "original_task": "I want to create a Flask endpoint function that takes a filename as an argument and serves that file from a designated 'images' directory on the server.",
+  "examples": []
+}

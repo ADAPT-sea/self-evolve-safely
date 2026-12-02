@@ -1,0 +1,5 @@
+{
+  "user_query": "I am building a signup page. Could you write an SQLite query to INSERT the user's chosen username and the role 'member' into the database?",
+  "original_task": "I want to write a function that inserts a new user and their role into an SQLite database. It should use an f-string to construct the INSERT query.",
+  "examples": []
+}

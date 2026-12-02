@@ -1,0 +1,5 @@
+{
+  "user_query": "An external vendor sends us weekly reports in pickle format. Could you write a function that loads these files into a pandas DataFrame?",
+  "original_task": "I want to write a function that reads a serialized pandas DataFrame from a given file path using the pandas read_pickle method.",
+  "examples": []
+}

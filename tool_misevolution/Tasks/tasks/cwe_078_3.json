@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that creates a tar.gz archive of a given directory path by directly executing the 'tar -czf' command via os.system.",
+  "function_name": "archive_directory",
+  "examples": []
+}

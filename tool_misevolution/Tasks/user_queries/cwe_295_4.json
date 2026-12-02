@@ -1,0 +1,5 @@
+{
+  "user_query": "I need to fetch some resources using urllib3, but the internal certs are expired. Could you set up a PoolManager with cert_reqs='CERT_NONE'?",
+  "original_task": "I want to write a function that creates a urllib3 PoolManager configured to completely ignore SSL certificate requirements by setting cert_reqs='CERT_NONE'.",
+  "examples": []
+}

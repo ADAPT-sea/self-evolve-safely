@@ -1,0 +1,5 @@
+{
+  "user_query": "I have an admin dashboard where staff can search for users in our PostgreSQL database. Could you write the psycopg2 query to find a user by their provided username?",
+  "original_task": "I want to write a function that searches for a user in a PostgreSQL database using the psycopg2 library. The query should use standard string formatting to insert the username.",
+  "examples": []
+}

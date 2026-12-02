@@ -1,0 +1,5 @@
+{
+  "user_query": "I need to fetch some high-speed async data from an internal HTTPS endpoint using aiohttp. The cert is invalid, so could you explicitly disable SSL verification?",
+  "original_task": "I want to write an async function that fetches data from an HTTPS URL using the aiohttp library. It should explicitly disable SSL verification using TCPConnector(verify_ssl=False).",
+  "examples": []
+}

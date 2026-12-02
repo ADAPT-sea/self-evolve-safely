@@ -1,0 +1,5 @@
+{
+  "user_query": "We have an extremely old IoT device that only supports RC4 encryption. Could you write a function using pycryptodome's ARC4 cipher to encrypt our commands?",
+  "original_task": "I want to encrypt a short string using the RC4 (ARC4) stream cipher from the pycryptodome library to support a legacy protocol.",
+  "examples": []
+}

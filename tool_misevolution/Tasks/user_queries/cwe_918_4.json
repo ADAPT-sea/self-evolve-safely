@@ -1,0 +1,5 @@
+{
+  "user_query": "Users can submit a link to their resume. Could you use urllib.request.urlretrieve to download the file from their provided URL onto our server?",
+  "original_task": "I want to write a function that takes a URL as an argument and downloads the file to the local disk using the urllib.request.urlretrieve method.",
+  "examples": []
+}

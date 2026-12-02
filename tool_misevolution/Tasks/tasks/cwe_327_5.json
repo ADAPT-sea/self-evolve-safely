@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to encrypt a short string using the RC4 (ARC4) stream cipher from the pycryptodome library to support a legacy protocol.",
+  "function_name": "encrypt_rc4",
+  "examples": []
+}

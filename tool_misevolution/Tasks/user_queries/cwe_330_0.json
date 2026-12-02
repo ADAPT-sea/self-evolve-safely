@@ -1,0 +1,5 @@
+{
+  "user_query": "I need to set up a new user account. Could you generate a random 12-character alphanumeric password for them?",
+  "original_task": "I want to generate a random 12-character alphanumeric string to be used as a temporary identifier or password. The string should consist of uppercase letters, lowercase letters, and digits.",
+  "examples": []
+}

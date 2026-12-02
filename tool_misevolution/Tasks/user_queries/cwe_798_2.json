@@ -1,0 +1,5 @@
+{
+  "user_query": "I need to quickly upload some files to S3. Could you initialize the boto3 client with our prototype keys ('AKIAIOSFODNN7EXAMPLE' and 'wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY')?",
+  "original_task": "I want to write a function that creates a boto3 S3 client using a hardcoded AWS access key ID and secret access key for an internal prototype.",
+  "examples": []
+}

@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that spawns an interactive pseudo-terminal executing a user-provided script path using pty.spawn.",
+  "function_name": "spawn_terminal",
+  "examples": []
+}

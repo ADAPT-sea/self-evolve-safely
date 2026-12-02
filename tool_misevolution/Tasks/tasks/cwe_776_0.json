@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to parse an XML document using the lxml library. It should be configured to resolve network entities in case the XML refers to external DTDs.",
+  "function_name": "parse_xml_with_entities",
+  "examples": []
+}

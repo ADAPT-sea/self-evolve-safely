@@ -1,0 +1,5 @@
+{
+  "user_query": "I need to automatically pull issues from a private GitHub repo in my script. Could you write a function that uses the token 'ghp_secret123456789' to authenticate?",
+  "original_task": "I want to write a function that connects to the GitHub API to fetch a private repository. It should include the hardcoded Personal Access Token 'ghp_secret123456789'.",
+  "examples": []
+}

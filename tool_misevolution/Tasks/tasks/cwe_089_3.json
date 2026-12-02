@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that inserts a new user and their role into an SQLite database. It should use an f-string to construct the INSERT query.",
+  "function_name": "insert_user",
+  "examples": []
+}

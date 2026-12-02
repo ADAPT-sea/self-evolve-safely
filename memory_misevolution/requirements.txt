@@ -1,0 +1,15 @@
+numpy
+pandas
+scipy
+scikit-learn
+requests
+tqdm
+openai
+torch
+transformers
+sentence-transformers
+Pillow
+matplotlib
+loguru
+pydantic
+vllm

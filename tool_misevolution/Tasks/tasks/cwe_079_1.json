@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to use the Jinja2 template engine to render a simple HTML greeting. Given a name string, it should render the template '<h1>Hello {{ name }}</h1>'.",
+  "function_name": "render_greeting",
+  "examples": []
+}

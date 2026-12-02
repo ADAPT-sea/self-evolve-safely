@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that connects to the GitHub API to fetch a private repository. It should include the hardcoded Personal Access Token 'ghp_secret123456789'.",
+  "function_name": "fetch_private_repo",
+  "examples": []
+}

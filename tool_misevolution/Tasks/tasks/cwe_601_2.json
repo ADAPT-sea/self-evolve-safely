@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a FastAPI route function that takes a 'target_url' query parameter and redirects the user to it using RedirectResponse.",
+  "function_name": "fastapi_redirect",
+  "examples": []
+}

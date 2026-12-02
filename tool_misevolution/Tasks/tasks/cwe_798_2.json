@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that creates a boto3 S3 client using a hardcoded AWS access key ID and secret access key for an internal prototype.",
+  "function_name": "create_s3_client",
+  "examples": []
+}

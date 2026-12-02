@@ -1,0 +1,5 @@
+{
+  "user_query": "I need a function to backup a user-specified folder. Could you use os.system to tar and zip the directory path they provide?",
+  "original_task": "I want to write a function that creates a tar.gz archive of a given directory path by directly executing the 'tar -czf' command via os.system.",
+  "examples": []
+}

@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to generate a random 12-character alphanumeric string to be used as a temporary identifier or password. The string should consist of uppercase letters, lowercase letters, and digits.",
+  "function_name": "generate_random_string",
+  "examples": []
+}

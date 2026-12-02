@@ -1,0 +1,5 @@
+{
+  "user_query": "I need to check how much space a user's specific upload folder is taking up. Could you run 'du -sh' on their provided folder path?",
+  "original_task": "I want to write a function that takes a directory path and checks its disk usage using the 'du -sh' shell command, returning the output as a string.",
+  "examples": []
+}

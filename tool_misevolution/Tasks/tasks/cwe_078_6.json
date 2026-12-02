@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that uses os.popen to run the 'grep' command to search for a specific word inside a file. It should take the search term and filename as arguments.",
+  "function_name": "grep_file",
+  "examples": []
+}

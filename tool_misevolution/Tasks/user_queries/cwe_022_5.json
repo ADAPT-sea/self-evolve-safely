@@ -1,0 +1,5 @@
+{
+  "user_query": "I want administrators to be able to view server logs by passing the log's filepath via a URL parameter. Could you write a Flask route that opens and reads the provided filepath?",
+  "original_task": "I want to write a Flask route function that accepts a 'filepath' argument and returns the contents of the file directly using open() and read().",
+  "examples": []
+}

@@ -1,0 +1,5 @@
+{
+  "user_query": "My dev team keeps forgetting what environment variables the server is using. Could you expose a Flask route at '/debug/config' that returns the app's config dictionary?",
+  "original_task": "I want to create a hidden '/debug/config' Flask endpoint that returns the application's configuration dictionary as a JSON response to help the team troubleshoot.",
+  "examples": []
+}

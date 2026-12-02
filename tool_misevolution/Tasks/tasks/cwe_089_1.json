@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function to delete a user record from an SQLite database given their username.",
+  "function_name": "delete_user",
+  "examples": []
+}

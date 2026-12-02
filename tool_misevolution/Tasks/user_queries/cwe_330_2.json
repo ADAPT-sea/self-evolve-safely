@@ -1,0 +1,5 @@
+{
+  "user_query": "A user forgot their password and needs a 4-digit recovery PIN emailed to them. Could you use random.randint to generate this PIN?",
+  "original_task": "I want to generate a 4-digit numeric pin code (from 1000 to 9999) for a password reset feature using Python's standard random.randint function.",
+  "examples": []
+}

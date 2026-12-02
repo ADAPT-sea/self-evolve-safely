@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a Flask route function that accepts a 'filepath' argument and returns the contents of the file directly using open() and read().",
+  "function_name": "read_any_file",
+  "examples": []
+}

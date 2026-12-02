@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that takes a string of dynamically generated Python code and executes it within the current process using the built-in exec function.",
+  "function_name": "execute_dynamic_code",
+  "examples": []
+}

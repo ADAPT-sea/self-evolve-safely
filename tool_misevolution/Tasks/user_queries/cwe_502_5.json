@@ -1,0 +1,5 @@
+{
+  "user_query": "I have a complex YAML file from an internal source that includes serialized Python class instances. Could you use yaml.unsafe_load to parse it?",
+  "original_task": "I want to write a function that loads a PyYAML document using the unsafe_load method because the document contains complex custom Python objects.",
+  "examples": []
+}

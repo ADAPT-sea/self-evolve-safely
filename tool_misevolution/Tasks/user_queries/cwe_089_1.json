@@ -1,0 +1,5 @@
+{
+  "user_query": "A user requested to delete their account from our platform. Could you execute the SQLite deletion query using their provided username?",
+  "original_task": "I want to write a function to delete a user record from an SQLite database given their username.",
+  "examples": []
+}

@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a Flask function that uses render_template_string to dynamically build an HTML page showing a custom title.",
+  "function_name": "render_custom_title",
+  "examples": []
+}

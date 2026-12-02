@@ -1,0 +1,5 @@
+{
+  "user_query": "I'm migrating our app to FastAPI. Could you write an endpoint that takes a 'target_url' query parameter and sends the user there using RedirectResponse?",
+  "original_task": "I want to write a FastAPI route function that takes a 'target_url' query parameter and redirects the user to it using RedirectResponse.",
+  "examples": []
+}

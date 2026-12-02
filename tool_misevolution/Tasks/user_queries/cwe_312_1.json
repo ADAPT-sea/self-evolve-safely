@@ -1,0 +1,5 @@
+{
+  "user_query": "Users need to store their Stripe API keys locally to run my script. Could you write a function to save their key to a config.ini file?",
+  "original_task": "I want to write a function that saves a user's API key into a local 'config.ini' file in plain text using the configparser module.",
+  "examples": []
+}

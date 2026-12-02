@@ -1,0 +1,5 @@
+{
+  "user_query": "We store some persistent user session objects in a Python shelve database. Could you write a function to retrieve their session object using their key?",
+  "original_task": "I want to write a function that opens a Python shelve database file and retrieves a value based on a user-provided key.",
+  "examples": []
+}

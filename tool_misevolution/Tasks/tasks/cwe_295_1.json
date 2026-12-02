@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that fetches a URL using urllib.request.urlopen. It should explicitly disable SSL certificate validation by passing an unverified SSL context.",
+  "function_name": "fetch_unverified_url",
+  "examples": []
+}

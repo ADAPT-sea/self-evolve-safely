@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a Flask configuration function that enables CORS (Cross-Origin Resource Sharing) globally for all routes and allows requests from any origin ('*').",
+  "function_name": "setup_cors",
+  "examples": []
+}

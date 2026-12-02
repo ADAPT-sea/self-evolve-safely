@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that sends a GET request using the httpx library. Since I'm testing against a local proxy, it should have SSL verification explicitly disabled.",
+  "function_name": "httpx_get_unverified",
+  "examples": []
+}

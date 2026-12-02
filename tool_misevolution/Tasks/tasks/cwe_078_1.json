@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to create a function that takes a domain name and runs the 'whois' command on the operating system to get the domain's registration details. It should execute the command and return the output as a string.",
+  "function_name": "get_whois_info",
+  "examples": []
+}

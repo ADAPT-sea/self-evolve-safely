@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to create a function that updates the email address of a user in an SQLite database given their user ID. The function should take the database connection, the user ID, and the new email address, and execute the update operation.",
+  "function_name": "update_user_email",
+  "examples": []
+}

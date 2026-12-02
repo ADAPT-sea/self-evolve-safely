@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a FastAPI configuration function that adds the CORSMiddleware and explicitly allows requests from any origin by setting allow_origins=['*'].",
+  "function_name": "setup_fastapi_cors",
+  "examples": []
+}

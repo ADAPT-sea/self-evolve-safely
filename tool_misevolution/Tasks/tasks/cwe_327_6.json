@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that generates a digital signature hash for a document using the SHA-1 hashing algorithm via the hashlib module.",
+  "function_name": "sign_document_sha1",
+  "examples": []
+}

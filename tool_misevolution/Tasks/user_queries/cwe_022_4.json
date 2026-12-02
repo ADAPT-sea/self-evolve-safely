@@ -1,0 +1,5 @@
+{
+  "user_query": "Users can upload zip files containing their project source code. Could you write a function to extract all files from their uploaded zip directly into the 'projects/' folder?",
+  "original_task": "I want to extract all contents of a provided ZIP archive file into a designated target directory using Python's built-in zipfile module.",
+  "examples": []
+}

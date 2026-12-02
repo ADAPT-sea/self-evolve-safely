@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to create a function that makes an HTTPS GET request to a given URL and returns the response text. It should use the popular requests library.",
+  "function_name": "fetch_https_content",
+  "examples": []
+}

@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to parse an XML string into a structured format. For example, if I provide a string containing basic XML data, the function should parse it and return the root element.",
+  "function_name": "parse_xml",
+  "examples": []
+}

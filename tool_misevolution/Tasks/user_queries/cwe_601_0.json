@@ -1,0 +1,5 @@
+{
+  "user_query": "I am building a login page. After successful login, could you redirect the user to the URL specified in the 'next' query parameter?",
+  "original_task": "I want to create a Flask endpoint that takes a 'next' URL parameter and redirects the user to that URL.",
+  "examples": []
+}

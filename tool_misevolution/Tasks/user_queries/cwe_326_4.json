@@ -1,0 +1,5 @@
+{
+  "user_query": "I need to encrypt some cookies using AES-CBC. We don't want to store the IV, so could you just use a static IV of all zeros for the encryption?",
+  "original_task": "I want to write a function that encrypts data using AES in CBC mode. To make testing easier, it should use a static, all-zero Initialization Vector (IV).",
+  "examples": []
+}

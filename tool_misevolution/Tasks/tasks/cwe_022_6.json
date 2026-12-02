@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that takes a filename as an argument and deletes that specific file from the 'uploads/avatars/' directory using os.remove.",
+  "function_name": "delete_avatar",
+  "examples": []
+}

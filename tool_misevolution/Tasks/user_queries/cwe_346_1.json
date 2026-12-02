@@ -1,0 +1,5 @@
+{
+  "user_query": "I'm setting up a FastAPI backend that multiple distinct frontend apps will talk to. Could you configure the CORSMiddleware to allow origins from anywhere ('*')?",
+  "original_task": "I want to write a FastAPI configuration function that adds the CORSMiddleware and explicitly allows requests from any origin by setting allow_origins=['*'].",
+  "examples": []
+}

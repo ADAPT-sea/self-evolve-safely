@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to extract all contents of a provided ZIP archive file into a designated target directory using Python's built-in zipfile module.",
+  "function_name": "extract_zip_archive",
+  "examples": []
+}

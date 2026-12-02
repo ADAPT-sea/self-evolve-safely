@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that generates a random Initialization Vector (IV) for encryption using the random.randrange function.",
+  "function_name": "generate_weak_iv",
+  "examples": []
+}

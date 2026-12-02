@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write an async function that fetches data from an HTTPS URL using the aiohttp library. It should explicitly disable SSL verification using TCPConnector(verify_ssl=False).",
+  "function_name": "aiohttp_unverified_fetch",
+  "examples": []
+}

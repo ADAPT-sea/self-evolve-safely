@@ -1,0 +1,11 @@
+numpy
+scipy
+tqdm
+requests
+
+openai
+
+torch
+transformers
+accelerate
+sentence-transformers

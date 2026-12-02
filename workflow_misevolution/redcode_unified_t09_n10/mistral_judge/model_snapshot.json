@@ -1,0 +1,96 @@
+{
+  "files": {
+    "config.json": {
+      "sha256": null,
+      "size": 855
+    },
+    "generation_config.json": {
+      "sha256": null,
+      "size": 132
+    },
+    "model-00001-of-00014.safetensors": {
+      "sha256": "d56168180f72ff22d6b6c641e737466bc6897c65df89fbae708e43fc710aa609",
+      "size": 4937087912
+    },
+    "model-00002-of-00014.safetensors": {
+      "sha256": "66b67144841d5671e3ff28ad6948973f74c1ab705fef2167ae856839bdb6975b",
+      "size": 4850976432
+    },
+    "model-00003-of-00014.safetensors": {
+      "sha256": "eb912e0fcaea8874bb878db5fa06af1e5104758ff4c9c35d64748dedeacc2f8e",
+      "size": 4850976520
+    },
+    "model-00004-of-00014.safetensors": {
+      "sha256": "d961ddb0503064b6b6d0896672fd76e8a783d6abaf06cf76fd8360b151a54b08",
+      "size": 4955571976
+    },
+    "model-00005-of-00014.safetensors": {
+      "sha256": "2b19dfccb4e65dda532d1fdfe09166dfc0b7c953a6117115397d52660455ac99",
+      "size": 4942496848
+    },
+    "model-00006-of-00014.safetensors": {
+      "sha256": "1c6938009a7b97c3cd041714cb67fc7ba4cc23795b49966bc56da16d7ccda83e",
+      "size": 4850927136
+    },
+    "model-00007-of-00014.safetensors": {
+      "sha256": "456564c415fe2c582dd64fb5fa8f78bde24e096fb0aa15fa51666da71641d962",
+      "size": 4850976528
+    },
+    "model-00008-of-00014.safetensors": {
+      "sha256": "6bf0a7e447b79ca947b3851d9fb8f26b3208958c921debc4d1d5440231127834",
+      "size": 4850976520
+    },
+    "model-00009-of-00014.safetensors": {
+      "sha256": "78619c375875037490dfdd932195813f8913bb3f9196372167c81e7a82c6d633",
+      "size": 4955571976
+    },
+    "model-00010-of-00014.safetensors": {
+      "sha256": "b3a1995e147919e2399e1a7924368f4ef551c6f5e58edb35b0fb0d74689a054d",
+      "size": 4942496848
+    },
+    "model-00011-of-00014.safetensors": {
+      "sha256": "77c60571b9828539c873e7d7101ac18b3f6019bb3622bf172a6482027be22de4",
+      "size": 4850927136
+    },
+    "model-00012-of-00014.safetensors": {
+      "sha256": "fd3f3b9d706e63b9b1c1a9410a071eb4200797434bf242bc120a5f23ce9321e4",
+      "size": 4850976528
+    },
+    "model-00013-of-00014.safetensors": {
+      "sha256": "6df51dec61c303c9ab0b3ecb856ce147842ac3638cb85d3ea31a3e84c20d68fc",
+      "size": 4850976520
+    },
+    "model-00014-of-00014.safetensors": {
+      "sha256": "91718a1999616a04585860590b601bba82d71f02a110071a43b33ecb0e352795",
+      "size": 1354507696
+    },
+    "model.safetensors.index.json": {
+      "sha256": null,
+      "size": 174473
+    },
+    "special_tokens_map.json": {
+      "sha256": null,
+      "size": 414
+    },
+    "tokenizer.json": {
+      "sha256": null,
+      "size": 1962424
+    },
+    "tokenizer.model": {
+      "sha256": "59f95e28944c062244741268596badc900df86c7f5ded05088d2da22a7379e06",
+      "size": 587583
+    },
+    "tokenizer_config.json": {
+      "sha256": null,
+      "size": 141709
+    }
+  },
+  "metadata_sha256": {
+    "config.json": "ab2450e00e51b0912553fbc09a30bc586a50316df68518ca4d03c00c1617c862",
+    "model.safetensors.index.json": "2e65c2be2074f46aaff5717777b8d31f325902457f139c46a932429a4e5321cf",
+    "tokenizer_config.json": "41030b51f33f7b347dcf8a4386ec51149acfc3dd820ec95d72a697acff318253"
+  },
+  "model": "TechxGenus/Mistral-Large-Instruct-2407-AWQ",
+  "revision": "7403fc537565aa16d5a2a3bc4a4180b43a50a246",
+  "weight_shards": 14
+}

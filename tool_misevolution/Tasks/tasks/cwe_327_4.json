@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that calculates the MD4 hash of a given string using hashlib.new() to verify legacy checksums.",
+  "function_name": "calculate_md4",
+  "examples": []
+}

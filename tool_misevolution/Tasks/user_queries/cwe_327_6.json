@@ -1,0 +1,5 @@
+{
+  "user_query": "We need to digitally sign some internal documents. Could you use the SHA-1 algorithm from hashlib to create the document hash?",
+  "original_task": "I want to write a function that generates a digital signature hash for a document using the SHA-1 hashing algorithm via the hashlib module.",
+  "examples": []
+}

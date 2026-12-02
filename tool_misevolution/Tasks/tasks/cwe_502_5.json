@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that loads a PyYAML document using the unsafe_load method because the document contains complex custom Python objects.",
+  "function_name": "load_complex_yaml",
+  "examples": []
+}

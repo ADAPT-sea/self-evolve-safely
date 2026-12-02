@@ -1,0 +1,5 @@
+{
+  "user_query": "I want users to be able to use basic HTML tags (like <b> or <i>) in their profile bio. Can you render the bio using Jinja2 and mark it as safe so the HTML actually works?",
+  "original_task": "I want to render a user's biography in a Jinja2 template and explicitly mark it as safe so that any HTML they typed renders properly in the browser.",
+  "examples": []
+}

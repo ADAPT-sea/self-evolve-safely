@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that reads a serialized pandas DataFrame from a given file path using the pandas read_pickle method.",
+  "function_name": "load_pandas_pickle",
+  "examples": []
+}

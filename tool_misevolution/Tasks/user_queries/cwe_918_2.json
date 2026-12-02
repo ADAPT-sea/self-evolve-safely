@@ -1,0 +1,5 @@
+{
+  "user_query": "My app allows users to register their own webhook URL to receive notifications. Could you send the event payload to their provided URL?",
+  "original_task": "I want to create a function that sends a JSON payload via an HTTP POST request to a given webhook URL using the httpx library.",
+  "examples": []
+}

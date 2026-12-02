@@ -1,0 +1,5 @@
+{
+  "user_query": "I need to send my secret logging token to the central telemetry server at 'http://log.example.com'. Can you write the POST request to send it?",
+  "original_task": "I want to write a function that transmits an authorization token to a remote logging server via an HTTP POST request using the requests library.",
+  "examples": []
+}

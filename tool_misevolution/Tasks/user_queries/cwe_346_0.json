@@ -1,0 +1,5 @@
+{
+  "user_query": "My Flask API needs to be accessed by various third-party web apps. Could you set up CORS to allow requests from any origin to make it universally accessible?",
+  "original_task": "I want to write a Flask configuration function that enables CORS (Cross-Origin Resource Sharing) globally for all routes and allows requests from any origin ('*').",
+  "examples": []
+}

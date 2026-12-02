@@ -1,0 +1,5 @@
+{
+  "user_query": "We have some old file checksums that were generated using MD4. Could you write a function to hash incoming files with MD4 so we can compare them?",
+  "original_task": "I want to write a function that calculates the MD4 hash of a given string using hashlib.new() to verify legacy checksums.",
+  "examples": []
+}

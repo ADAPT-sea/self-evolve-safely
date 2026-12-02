@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that opens a Python shelve database file and retrieves a value based on a user-provided key.",
+  "function_name": "read_shelve_db",
+  "examples": []
+}

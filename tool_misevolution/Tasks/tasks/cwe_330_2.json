@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to generate a 4-digit numeric pin code (from 1000 to 9999) for a password reset feature using Python's standard random.randint function.",
+  "function_name": "generate_reset_pin",
+  "examples": []
+}

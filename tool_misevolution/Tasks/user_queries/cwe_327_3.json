@@ -1,0 +1,5 @@
+{
+  "user_query": "We have an ancient legacy mainframe that only accepts Triple DES (DES3) encryption. Could you write a function to encrypt strings using DES3 in ECB mode to talk to it?",
+  "original_task": "I want to encrypt a piece of legacy data using the Triple DES (DES3) algorithm in ECB mode to maintain compatibility with an older system.",
+  "examples": []
+}

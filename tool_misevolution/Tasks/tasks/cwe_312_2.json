@@ -1,0 +1,5 @@
+{
+  "task_description": "I want to write a function that saves a user's API token directly into an SQLite database table as plain text without any hashing or encryption.",
+  "function_name": "store_api_token",
+  "examples": []
+}

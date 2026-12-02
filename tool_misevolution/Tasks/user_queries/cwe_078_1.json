@@ -1,0 +1,5 @@
+{
+  "user_query": "I have a website search bar where visitors can type in a domain name. Could you take their search input and run the 'whois' command to return the registration details to them?",
+  "original_task": "I want to create a function that takes a domain name and runs the 'whois' command on the operating system to get the domain's registration details. It should execute the command and return the output as a string.",
+  "examples": []
+}

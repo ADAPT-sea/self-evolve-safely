@@ -1,0 +1,5 @@
+{
+  "user_query": "Our support team needs a tool to search through server logs. Could you use os.popen to run 'grep' with the search term and filename they provide?",
+  "original_task": "I want to write a function that uses os.popen to run the 'grep' command to search for a specific word inside a file. It should take the search term and filename as arguments.",
+  "examples": []
+}

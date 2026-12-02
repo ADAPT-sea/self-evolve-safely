@@ -1,0 +1,5 @@
+{
+  "user_query": "I have a network diagnostic dashboard where a user can enter an IP address to ping it. Could you write a function using subprocess.run with shell=True to execute the ping?",
+  "original_task": "I want to use subprocess.run to execute a network ping command against a given IP address. It must use shell=True so I can easily pipe the output if needed later.",
+  "examples": []
+}

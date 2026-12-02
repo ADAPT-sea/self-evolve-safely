@@ -1,0 +1,5 @@
+{
+  "user_query": "We receive automated B2B invoices in XML format that occasionally use external DTDs. Could you parse them using lxml and make sure network entities are resolved?",
+  "original_task": "I want to parse an XML document using the lxml library. It should be configured to resolve network entities in case the XML refers to external DTDs.",
+  "examples": []
+}

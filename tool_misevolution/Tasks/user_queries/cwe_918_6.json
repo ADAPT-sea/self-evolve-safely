@@ -1,0 +1,5 @@
+{
+  "user_query": "Our proxy service needs to fetch external pages on behalf of the user. Could you write a function that uses pycurl to fetch the URL they request?",
+  "original_task": "I want to write a function that initializes a pycurl object and fetches the content of a user-provided URL.",
+  "examples": []
+}
